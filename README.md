@@ -1,2 +1,29 @@
-# arni-workout-bot
-Telegram bot for workout tracking with smart progressive overload engine
+# Arni — Telegram Workout Bot
+
+Умный бот для контроля тренировок с автоматическим расчётом весов, прогрессии и пробитием плато.
+
+## Возможности
+
+- Автоматический расчёт рабочего веса, подходов и повторений
+- 4 стратегии пробития плато
+- Double progression
+- RPE, дроп-сеты, rest-pause
+- Статистика, рекорды, вес тела
+- Редактирование программы
+
+## Запуск локально
+
+```bash
+pip install -r requirements.txt
+export BOT_TOKEN="ваш_telegram_токен"
+python bot.py
+```
+
+## Деплой на Railway
+
+1. Создай проект на Railway
+2. Подключи этот репозиторий
+3. Добавь переменную окружения `BOT_TOKEN`
+4. Deploy
+
+Бот запускается как worker (`python bot.py`).
